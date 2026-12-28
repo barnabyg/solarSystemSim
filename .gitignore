@@ -83,6 +83,10 @@ test-results/
 playwright-report/
 blob-report/
 
+# Local FPS diagnostics
+/contention.cjs
+/single.cjs
+
 
 # --- Parallel-thread worktrees (AGENTS.md) ---
 .worktrees/
